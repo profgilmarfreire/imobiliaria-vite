@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-Dezn_h7o.js";document.getElementById(`btnMensagem`).addEventListener(`click`,()=>{alert(`Oferta Especial: Entrada facilitada e financiamento aprovado rapidamente!`)});

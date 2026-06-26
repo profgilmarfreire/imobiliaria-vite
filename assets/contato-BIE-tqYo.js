@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-Dezn_h7o.js";var e=document.getElementById(`formContato`),t=document.getElementById(`resultado`);e.addEventListener(`submit`,function(n){n.preventDefault(),t.textContent=`Obrigado pelo contato, ${document.getElementById(`nome`).value}! Em breve nossa equipe retornará.`,e.reset()});
